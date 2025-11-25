@@ -1,0 +1,612 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: #333; 
+    background-color: #f7f9f9; 
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #0c4a6e; 
+}
+
+a {
+    text-decoration: none;
+    color: #1e3a8a; 
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #fcd34d; 
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- 1. Cabeçalho e Navegação --- */
+.header {
+    background-image: linear-gradient(to right, #4da6c9, #0d3557);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+   ;
+}
+
+
+.logo {
+    text-align: left;
+    line-height: 1.1;
+}
+
+.logo-image {
+    height: 60px;
+    width: auto;
+    display: block; 
+}
+
+.nav  {
+    display: flex;
+    gap: 30px;
+}
+
+.nav a {
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: white;
+}
+/* --- 2. Hero Section (Página Inicial) --- */
+.banner {
+    text-align: center;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+    padding: 0; 
+    margin: 0; 
+    margin-top: 0;
+}
+
+.banner img {
+    width: 100%; 
+    height: auto; 
+    display: block; 
+}
+
+
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    font-weight: 700;
+    color: #ffffff; 
+    margin-bottom: 0.5rem;
+}
+
+.main-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-style: italic;
+    color: #ffffff; 
+    margin-top: 0;
+}
+
+
+/* --- Seções Comuns --- */
+.section {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #1e3a8a; 
+}
+
+
+/* --- 3. Seção Vantagens --- */
+
+
+.vantagens-section {
+    background-color: #ffffff; 
+    padding: 80px 0;
+    background-image: url(./img/Fundo\ vantagens.png);
+    background-repeat: no-repeat;
+}
+
+.vantagens-espaço {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    text-align: center;
+    gap: 30px;
+}
+
+.vantagem-item {
+    flex-basis: 30%;
+    max-width: 300px;
+}
+
+.circulo {
+    width: 150px;
+    height: 150px;
+    background-color: #7DA6B8; 
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    
+   
+}
+
+.vantagem-image {
+    max-width: 220px;  
+    max-height: 220px; 
+    object-fit: contain; 
+    display: block; 
+    align-items: center;
+    justify-content: center;
+}
+
+.vantagem-texto {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #0c4a6e; 
+    text-transform: uppercase;
+    font-family: 'Playfair Display', serif; 
+    font-style: italic; 
+}
+
+
+/* --- 4. Seção Suítes (Miniaturas) --- */
+.suites-icones {
+    background-color: #f3f4f6; 
+    padding: 80px 0;
+}
+
+.suites-espaço {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+    align-items: start; /* Garante alinhamento superior */
+}
+
+.suite-link {
+    text-align: center;
+    color: inherit;
+    display: block;
+}
+
+.suite-card {
+    transition: transform 0.3s ease;
+}
+
+.suite-card:hover {
+    transform: scale(1.03);
+}
+
+.suite-moldura {
+    position: relative; 
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Mantém quadrado */
+    background-image: url('./img/moldura.png'); 
+    background-position: center center; 
+    background-repeat: no-repeat;
+    background-size: 350%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.suite-image-arrumar {
+   
+    width: 60%; 
+    height: 60%;
+    border-radius: 50%; 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    z-index: 1; 
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.2);
+}
+
+
+.suite-1-image { background-image: url('./img/suite\ de\ perolas.jpg'); background-color: #eee; }
+.suite-2-image { background-image: url('./img/suite\ coral.png'); background-color: #ddd; }
+.suite-3-image { background-image: url('./img/suite\ estrela.png'); background-color: #ccc; }
+
+
+.suite-nome {
+    position: absolute; 
+    bottom: 5%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 2; 
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-style: italic;
+    color: #0c4a6e; 
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8), -2px -2px 4px rgba(255, 255, 255, 0.8);
+    margin: 0;
+}
+
+
+/* --- 5. Seção Reserve Já / Contato --- */
+.reserve-section {
+    background-image: url(./img/fundo\ form.png); 
+    color: #ffffff; 
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+    background-size: cover; /* Faz a imagem cobrir tudo */
+    background-position: center; /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Não deixa a imagem repetir */
+}
+
+
+.reserve-content {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.reserve-title {
+    font-family: 'Playfair Display', cursive; 
+    font-size: 3rem;
+    font-style: italic;
+    margin-bottom: 50px;
+    color: #ffffff; 
+    letter-spacing: 1px;
+}
+
+.reserve-form-caixa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.reserve-form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.form-grupo {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-grupo label {
+    font-weight: 700;
+    margin-bottom: 5px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.form-grupo input {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: #ffffff; 
+    color: #333; 
+    font-size: 1rem;
+}
+
+.btn-buscar {
+    grid-column: 1 / -1; 
+    padding: 12px 30px;
+    background-color: white; 
+    color: #0c4a6e; 
+    border: none;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    max-width: 250px;
+    margin: 20px auto 0;
+}
+
+.btn-buscar:hover {
+    background-color: whitesmoke;
+    transform: translateY(-2px);
+}
+
+.contact-info p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    font-weight: 400;
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.contact-info i {
+    color: white; /* Cor accent */
+    margin-right: 8px;
+    font-size: 1.3rem;
+}
+
+/* --- Rodapé --- */
+.footer {
+    background-color:#5e8faa;
+    color: white;
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 0.8rem;
+}
+
+
+/* ================================================= */
+/* --- Estilos da Página de Suítes (suites.html) --- */
+/* ================================================= */
+.suites-page {
+    padding: 40px 0;
+}
+
+.page-main-titulo {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 50px;
+    color: #1e3a8a; /* Cor primary */
+}
+
+
+.suite-detalhe-section {
+    /* Layout padrão: Imagem à direita, Descrição à esquerda */
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding: 50px 0;
+    flex-direction: row; /* Mantém o layout 'Descrição | Imagem' */
+}
+
+.suite-image-detalhe {
+    flex: 0.5; 
+    width: 100%;
+    aspect-ratio: 3 / 4; 
+    border-radius: 50% / 50%; 
+    background-size: cover;
+    background-position: center;
+    border: 5px solid #5e8faa; 
+    overflow: hidden;
+    background-color: #ccc;
+}
+
+
+
+.suite-oceana { background-image: url('./img/suite\ de\ perolas.jpg'); }
+.suite-recife { background-image: url('./img/suite\ coral.png'); }
+.suite-constelacao { background-image: url('./img/suite\ estrela.png'); }
+
+
+.suite-descrição-caixa {
+    flex: 1;
+    padding: 20px;
+    background-image: url('./img/ILHA\ BELA.png'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    padding: 40px; 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.suite-descrição-caixa p {
+    margin-bottom: 15px;
+    text-align: justify;
+    color: #333; 
+}
+
+
+.suite-name-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #0c4a6e; 
+}
+
+
+
+.daily-rate {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1e3a8a; 
+    margin: 25px 0;
+}
+
+.btn-reserve {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #ffffff; 
+    color: #1e3a8a; 
+    border-radius: 25px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 
+                0 1px 3px rgba(0, 0, 0, 0.08); 
+    background-image: linear-gradient(180deg, #ffffff, #f0f0f0);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.1s;
+    border: 1px solid #ddd; 
+}
+
+.btn-reserve:hover {
+    background-color: #fcd34d; 
+    color: #0c4a6e; 
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); 
+    transform: translateY(-1px); 
+}
+
+
+
+/* ================================================ */
+/* --------------  RESPONSIVIDADE  ---------------- */
+/* ================================================ */
+
+/* --- Telas grandes (até ~1200px) --- */
+@media (max-width: 1200px) {
+    .reserve-form {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .suites-espaço {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* --- Tablets e telas médias (até ~900px) --- */
+@media (max-width: 900px) {
+
+    /* HEADER */
+    .header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 20px;
+        text-align: center;
+    }
+
+    .nav {
+        gap: 15px;
+    }
+
+    /* VANTAGENS */
+    .vantagens-espaço {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .vantagem-item {
+        max-width: 80%;
+    }
+
+    /* SUÍTES (miniaturas) */
+    .suites-espaço {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    /* FORMULÁRIO */
+    .reserve-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* DETALHE DAS SUÍTES – layout vira "imagem em cima" */
+    .suite-detalhe-section {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .suite-image-detalhe {
+        width: 70%;
+    }
+
+    .suite-descrição-caixa {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+
+/* --- Celulares grandes (até ~650px) --- */
+@media (max-width: 650px) {
+
+    .main-title {
+        font-size: 2.7rem;
+    }
+
+    .main-subtitle {
+        font-size: 1.4rem;
+    }
+
+    /* FORMULÁRIO */
+    .reserve-form {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-buscar {
+        max-width: 200px;
+    }
+
+    /* SUÍTE DETALHADA */
+    .suite-image-detalhe {
+        width: 85%;
+    }
+
+    .suite-name-title {
+        font-size: 2rem;
+    }
+
+    .daily-rate {
+        font-size: 1.1rem;
+    }
+}
+
+/* --- Celulares pequenos (até ~480px) --- */
+@media (max-width: 480px) {
+
+    .header {
+        padding: 10px;
+    }
+
+    .logo-image {
+        height: 45px;
+    }
+
+    .nav a {
+        font-size: 0.8rem;
+    }
+
+    /* Banner */
+    .main-title {
+        font-size: 2.2rem;
+    }
+
+    .main-subtitle {
+        font-size: 1.1rem;
+    }
+
+    /* Vantagens – círculos menores */
+    .circulo {
+        width: 120px;
+        height: 120px;
+    }
+
+    /* Suítes (miniaturas) */
+    .suite-moldura {
+        background-size: 300%;
+    }
+
+    .suite-nome {
+        font-size: 1.5rem;
+    }
+
+    /* Rodapé */
+    .footer {
+        font-size: 0.7rem;
+    }
+}
